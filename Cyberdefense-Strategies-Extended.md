@@ -5,6 +5,8 @@
     * [Vulnerability Checker](https://github.com/flowyroll/downfall/tree/main/POC/gds_spy)
     * **Mitigation**: Intel Microcode Update Expected
 
+---
+---
 ## Automatic Instance, VM, Jail Lockdown & Management Strategies
 
 1. Set the correct paths to jailed confs in `harden-freebsd.py` lines 32-38 and run for each jail.
